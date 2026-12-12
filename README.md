@@ -2,7 +2,7 @@
 
 A console program for restaurant staff. It keeps a menu of food and drinks, takes orders from customers, handles them in a queue and saves everything to text files.
 
-Final project in the course **C++ and object-oriented programming (DV1627)** at Blekinge Institute of Technology (BTH), January 2026. The program's menus and output are in Swedish.
+Final project in the course **Programming in C++ (DV1627)** at Blekinge Institute of Technology (BTH), January 2026. The program's menus and output are in Swedish.
 
 ## What the code shows
 
