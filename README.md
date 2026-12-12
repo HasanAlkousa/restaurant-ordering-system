@@ -4,6 +4,8 @@ A console program for restaurant staff. It keeps a menu of food and drinks, take
 
 Final project in the course **Programming in C++ (DV1627)** at Blekinge Institute of Technology (BTH), January 2026. The program's menus and output are in Swedish.
 
+![The main menu and the menu listing (left), and an order with a pizza and a drink being added to the queue (right)](docs/demo.png)
+
 ## What the code shows
 
 - **Inheritance and polymorphism:** the abstract base class `MenuItem` has a pure virtual `display()`, and `Food` and `Beverage` override it with their own details

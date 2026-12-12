@@ -39,7 +39,8 @@ double Order::calculateTotal() const {
 // Visa order
 void Order::display() const {
     cout << "\n+===================================+" << endl;
-    cout << "|      ORDER #" << orderID << "                  |" << endl;
+    string title = "      ORDER #" + to_string(orderID);
+    cout << "|" << title << string(title.size() < 35 ? 35 - title.size() : 0, ' ') << "|" << endl;
     cout << "+===================================+" << endl;
     cout << "Kund: " << customerName << endl;
     cout << "Status: " << status << endl;

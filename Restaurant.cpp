@@ -6,7 +6,8 @@ Restaurant::Restaurant(string name) : restaurantName(name) {
     orderHandler = new OrderHandler();
 
     cout << "\n+===================================+" << endl;
-    cout << "|   " << restaurantName << "   |" << endl;
+    size_t padding = restaurantName.size() < 35 ? 35 - restaurantName.size() : 0;
+    cout << "|" << string(padding / 2, ' ') << restaurantName << string(padding - padding / 2, ' ') << "|" << endl;
     cout << "+===================================+" << endl;
     cout << "[OK] Restaurang initierad!" << endl;
 }
