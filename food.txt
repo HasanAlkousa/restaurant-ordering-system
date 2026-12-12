@@ -1,0 +1,33 @@
+4
+FOOD
+Margherita Pizza
+89
+1
+tomat, mozzarella, basilika
+15
+850
+Pizza
+FOOD
+Carbonara
+95
+2
+pasta, bacon, agg, parmesan
+20
+1200
+Pasta
+FOOD
+Caesarsallad
+79
+3
+sallad, kyckling, krutonger, dressing
+10
+450
+Sallad
+FOOD
+Entrecote
+189
+4
+notkott, potatis, bearnaisesas
+25
+950
+Kott

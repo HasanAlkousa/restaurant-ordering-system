@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.vcxproj.user
+
+# g++ build
+restaurant
+restaurant.exe
+*.o
